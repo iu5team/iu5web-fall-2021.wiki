@@ -11,10 +11,9 @@
 ### Облачные редакторы кода:
 1. [repl.it](https://repl.it/)
 
-## Cредства на основе ноутбуков:
+## Cредства на основе [ноутбуков](https://jupyter.org):
 1. Дистрибутив для локальной установки [Anaconda](https://www.anaconda.com/distribution/)
 
 ### Облачные ноутбуки:
 1. https://colab.research.google.com (облачный сервис от Google)
 1. https://datalore.io (облачный сервис от JetBrains)
-1. https://notebooks.azure.com (облачный сервис от Microsoft, есть поддержа Python, R, F#)
